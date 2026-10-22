@@ -32,7 +32,6 @@ namespace Domain
 
         public EstadoEnum Estado { get; set; }
 
-        public String TESTGIT { get; set; }
 
         public Cliente Cliente { get; set; }
 
