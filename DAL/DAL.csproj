@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7F5E6B86-84DA-4DF1-9DF7-93CF49205D51}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DAL</RootNamespace>
+    <AssemblyName>DAL</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Factory\FactoryDAL.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\ClienteAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EmpleadoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EmpresaDatosHistoricosAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\FacturaAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\FacturaDetalleAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\OrdenCompraDetalleAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\PedidoPersonalizadoMedidasAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\PersonaAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\ProductoFinalMedidasAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\ProveedorMercaderiaAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\SucursalAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\LocalidadAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\MaterialUsadoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\MateriaPrimaAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\MedidaAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\OrdenCompraAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\PresupuestoDetalleAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\PedidoPersonalizadoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\PresupuestoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\ProductoFinalAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\ProveedorAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\ProvinciaAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\StockMPAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\StockProdAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\ClienteSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\MateriaPrimaCalidadAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\EmpresaDatosHistoricosSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\MateriaPrimaCalidadSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\MateriaPrimaSubtipoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\MateriaPrimaTipoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\MedidaSubtipoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\MedidaTipoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\CondicionFiscalAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\ProductoFinalSubtipoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Adapters\EnumAdapters\ProductoFinalTipoAdapter.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\MateriaPrimaSubtipoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\MateriaPrimaTipoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\MedidaSubtipoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\MedidaTipoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\CondicionFiscalSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\ProductoFinalSubtipoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\Enums\ProductoFinalTipoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\FacturaDetalleSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\OrdenCompraDetalleSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\EmpleadoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\FacturaSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\LocalidadSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\MaterialUsadoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\PedidoPersonalizadoDetalleMedidasSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\PersonaSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\PresupuestoDetalleSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\PresupuestoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\ProductoFinalMedidasSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\ProveedorMercaderiaSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\StockMPCalidadSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\SucursalSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\MateriaPrimaSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\MedidaSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\OrdenCompraSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\PedidoPersonalizadoSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\ProductoFinalSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\ProveedorSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\ProvinciaSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\StockMPSqlServerRepository.cs" />
+    <Compile Include="Implementations\SqlServer\StockPFSqlServerRepository.cs" />
+    <Compile Include="Interfaces\IAddRepository.cs" />
+    <Compile Include="Interfaces\IGenericAdapter.cs" />
+    <Compile Include="Interfaces\IGenericRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\Enums\IMateriaPrimaCalidadRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\Enums\IMateriaPrimaSubtipoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\Enums\IMedidaSubtipoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\Enums\IProductoFinalSubtipoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IClienteRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IEmpresaDatosHistoricosRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IMedidaRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IPedidoPersonalizadoDetalleMedidasRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IPersonaRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IEmpleadoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IFacturaDetalleRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IFacturaRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\ILocalidadRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IProductoFinalMedidasRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IStockMPCalidadRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\ISucursalRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IMaterialUsadoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IMateriaPrimaRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IOrdenCompraDetalleRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IOrdenCompraRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IPedidoPersonalizadoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IPresupuestoDetalleRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IPresupuestoRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IProductoFinalRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IProveedorMercaderiaRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IProveedorRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IStockMPRepository.cs" />
+    <Compile Include="Interfaces\RepositoryInterfaces\IStockPFRepository.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tools\SqlHelper.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="DataAccessExceptions\" />
+    <Folder Include="Implementations\Memory\" />
+    <Folder Include="Implementations\PlainText\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj">
+      <Project>{bf9beb34-717d-4495-bd92-2a9d58c0459e}</Project>
+      <Name>Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Services\Services.csproj">
+      <Project>{723cf6e3-a47c-4f4f-b4e0-39aa84893150}</Project>
+      <Name>Services</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
