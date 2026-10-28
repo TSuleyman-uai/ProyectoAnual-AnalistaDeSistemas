@@ -24,7 +24,7 @@ namespace Domain
         public int CantidadRecibida { get; set; }
 
 
-        public DateTime Fecharecibida { get; set; }
+        public DateTime FechaRecibida { get; set; }
 
 
         public string Observaciones { get; set; }

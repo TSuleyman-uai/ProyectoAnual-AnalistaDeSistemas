@@ -27,6 +27,6 @@ namespace Domain
         public Decimal PorcentajeBonificacion  { get; set; }
 
 
-        public Decimal Bonifiacion {  get; set; }
+        public Decimal Bonificacion {  get; set; }
     }
 }
