@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Domain.Enums;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -30,7 +31,7 @@ namespace Domain
         public DateTime FechaEmision {  get; set; }
 
 
-        public EstadoEnum Estado { get; set; }
+        public PedidoVentaEstado Estado { get; set; }
 
 
         public Cliente Cliente { get; set; }
@@ -55,16 +56,5 @@ namespace Domain
 
 
         public Decimal Total { get; set; }
-
-        public enum EstadoEnum
-        {
-            Pendiente,
-            Confirmado,
-            En_Preparacion,
-            Preparado,
-            Despachado,
-            Entregado,
-            Cancelado
-        }
     }
 }

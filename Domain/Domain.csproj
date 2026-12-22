@@ -49,6 +49,7 @@
     <Compile Include="Color.cs" />
     <Compile Include="ComprobanteDetalle.cs" />
     <Compile Include="EmpresaDatosHistoricos.cs" />
+    <Compile Include="Enums\PedidoVentaEstado.cs" />
     <Compile Include="Enums\MateriaPrimaCalidad.cs" />
     <Compile Include="Enums\MateriaPrimaSubtipo.cs" />
     <Compile Include="Enums\MateriaPrimaTipo.cs" />
