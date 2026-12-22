@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 namespace Domain
 {
     /// <summary>
-    /// Clase que define las propiedades de un PedidoVenta.
+    /// Clase que define las propiedades de una orden de compra que recibo por parte del cliente.
     /// </summary>
     public class PedidoVenta
     {

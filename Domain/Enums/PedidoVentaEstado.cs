@@ -14,7 +14,7 @@ namespace Domain.Enums
         /// <value>La propiedad <c>IdPedidoVentaEstado</c> representa el valor identificatorio único del estado del Pedido de Venta.</value>
         public Guid IdPedidoVentaEstado { get; set; }
 
-        /// <value>La propiedad <c>Descripcion</c> representa la descripción de la calidad.</value>
+        /// <value>La propiedad <c>Descripcion</c> representa la descripción del estado.</value>
         public string Descripcion { get; set; }
     }
 }

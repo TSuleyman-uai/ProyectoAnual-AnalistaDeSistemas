@@ -19,12 +19,9 @@ namespace Domain
 
 
         public OrdenCompraDetalle OrdenCompraDetalle { get; set;}
-
+        
 
         public int CantidadRecibida { get; set; }
-
-
-        public DateTime FechaRecibida { get; set; }
 
 
         public string Observaciones { get; set; }

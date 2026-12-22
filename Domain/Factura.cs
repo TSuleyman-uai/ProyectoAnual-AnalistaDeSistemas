@@ -46,12 +46,12 @@ namespace Domain
         /// <value>La propiedad <c>SubtotalFact</c> representa el valor de la suma de todos los precios subtotales de cada producto final.</value>
         public decimal SubtotalFact { get; set; }
 
-        /// <value>La propiedad <c>PorcenBonifFact</c> representa el porcentaje de bonificación presente en el subtotal final.</value>
+        /// <value>La propiedad <c>PorcentajeBonificacion</c> representa el porcentaje de bonificación presente en el subtotal final.</value>
         /// <remarks>Este valor puede ser nulo, ya que la venta puede no tener ninguna bonificación ni descuento.</remarks>
-        public decimal PorcenBonifFact { get; set; }
+        public decimal PorcentajeBonificacion { get; set; }
 
         /// <value>La propiedad <c>BonifFact</c> representa la bonificación aplicable al subtotal de la factura.</value>
-        /// <remarks>Para obtener el valor de BonifFact se realiza: <code>BonifFact = SubtotalFact * PorcenBonifFact%</code></remarks>
+        /// <remarks>Para obtener el valor de BonifFact se realiza: <code>BonifFact = SubtotalFact * PorcentajeBonificacion</code></remarks>
         public decimal BonifFact { get; set; }
 
         /// <value>La propiedad <c>Total</c> representa el valor del precio total a cobrar.</value>

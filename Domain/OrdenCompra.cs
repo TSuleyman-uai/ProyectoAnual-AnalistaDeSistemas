@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace Domain
 {
     /// <summary>
-    /// Clase que define las propiedades de una Orden de Compra.
+    /// Clase que define las propiedades de una orden de compra que se envía al proveedor.
     /// </summary>
     public class OrdenCompra
     {

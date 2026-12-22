@@ -64,7 +64,7 @@ namespace DAL.Implementations.SqlServer.Adapters
                     CondVenta = obj[(int)FACTURACOLUMNA.condventa].ToString(),
                     DetalleProductos = FacturaDetalleSqlServerRepository.Current.GetListByIdFactura(Guid.Parse(obj[(int)FACTURACOLUMNA.idfactura].ToString())),
                     SubtotalFact = Convert.ToDecimal(obj[(int)FACTURACOLUMNA.subtotalfact]),
-                    PorcenBonifFact = Convert.ToDecimal(obj[(int)FACTURACOLUMNA.porcenboniffact]),
+                    PorcentajeBonificacion = Convert.ToDecimal(obj[(int)FACTURACOLUMNA.porcenboniffact]),
                     BonifFact = Convert.ToDecimal(obj[(int)FACTURACOLUMNA.boniffact]),
                     Total = Convert.ToDecimal(obj[(int)FACTURACOLUMNA.total]),
                     Moneda = obj[(int)FACTURACOLUMNA.moneda].ToString()

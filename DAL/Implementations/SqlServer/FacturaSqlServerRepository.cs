@@ -122,7 +122,7 @@ namespace DAL.Implementations.SqlServer
                 parametros[7] = new SqlParameter("@CondIVACliente", obj.Cliente.CondicionFiscal.ToString());
                 parametros[8] = new SqlParameter("@CondVenta", obj.CondVenta);
                 parametros[9] = new SqlParameter("@SubtotalFact", obj.SubtotalFact);
-                parametros[10] = new SqlParameter("@PorcenBonifFact", obj.PorcenBonifFact);
+                parametros[10] = new SqlParameter("@PorcenBonifFact", obj.PorcentajeBonificacion);
                 parametros[11] = new SqlParameter("@BonifFact", obj.BonifFact);
                 parametros[12] = new SqlParameter("@Total", obj.Total);
                 parametros[13] = new SqlParameter("@Moneda", obj.Moneda);
@@ -156,7 +156,7 @@ namespace DAL.Implementations.SqlServer
                 parametros[6] = new SqlParameter("@CondIVACliente", obj.Cliente.CondicionFiscal.ToString());
                 parametros[7] = new SqlParameter("@CondVenta", obj.CondVenta);
                 parametros[8] = new SqlParameter("@SubtotalFact", obj.SubtotalFact);
-                parametros[9] = new SqlParameter("@PorcenBonifFact", obj.PorcenBonifFact);
+                parametros[9] = new SqlParameter("@PorcenBonifFact", obj.PorcentajeBonificacion);
                 parametros[10] = new SqlParameter("@BonifFact", obj.BonifFact);
                 parametros[11] = new SqlParameter("@Total", obj.Total);
                 parametros[12] = new SqlParameter("@Moneda", obj.Moneda);

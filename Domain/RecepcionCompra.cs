@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace Domain
 {
     /// <summary>
-    /// Clase que define las propiedades de un RecepcionCompra.
+    /// Clase que define las propiedades del documento que respalda la recepción de mercadería comprada a un proveedor.
     /// </summary>
     public class RecepcionCompra
     {
@@ -24,6 +24,8 @@ namespace Domain
 
         public Sucursal Sucursal { get; set; }
 
+        /// <value>La propiedad <c>FechaEmision</c> representa la fecha y hora en la que se recibe la mercadería.</value>
+        public DateTime FechaRecepcion { get; set; }
 
         public Empleado Empleado { get; set; }
 
