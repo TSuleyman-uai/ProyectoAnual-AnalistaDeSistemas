@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using Domain.TablasIntermedias;
+using Domain.Tablas_intermedias;
 using BLL.Interfaces;
 using DAL.Interfaces.RepositoryInterfaces;
 using DAL.Factory;

@@ -9,7 +9,7 @@ using System.Data.SqlClient;
 using DAL.Tools;
 using DAL.Implementations.SqlServer.Adapters;
 using DAL.Interfaces.RepositoryInterfaces;
-using Domain.TablasIntermedias;
+using Domain.Tablas_intermedias;
 using Domain.Enums;
 
 namespace DAL.Implementations.SqlServer
