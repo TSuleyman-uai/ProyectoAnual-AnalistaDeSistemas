@@ -17,10 +17,10 @@ namespace Domain
         /// <value>La propiedad <c>IdFacturaAsignado</c> representa el valor identificatorio único de la factura asociada a este detalle.</value>
         public Guid IdFacturaAsignado { get; set; }
 
-        /// <value>La propiedad <c>ProductoVendido</c> de tipo <see cref="ProductoFinal"/> representa el producto al cual se detalla en el detalle de la factura.</value>
+        /// <value>La propiedad <c>ProductoVendido</c> representa el producto final vendido en este detalle de la factura.</value>
         public ProductoFinal ProductoVendido { get; set; }
 
-        /// <value>La propiedad <c>PrecioUnitario</c> representa el precio unitario histórico del producto final vendido.</value>
+        /// <value>La propiedad <c>PrecioUnitario</c> representa el precio unitario del producto final facturado.</value>
         public decimal PrecioUnitario { get; set; }
 
         /// <value>La propiedad <c>PorcenBonifProd</c> representa el porcentaje de bonificación presente en el precio unitario del producto final vendido.</value>
@@ -28,7 +28,7 @@ namespace Domain
         public decimal PorcenBonifProd { get; set; }
 
         /// <value>La propiedad <c>BonifProd</c> representa la bonificación aplicado a cada precio unitario del producto final vendido.</value>
-        /// <remarks>Para obtener el valor de BonifProd, se realiza: <code>BonifProd = PrecioUnitario * PorcenBonifProd / 100</code></remarks>
+        /// <remarks>Para obtener el valor de BonifProd, se realiza: <code>BonifProd = PrecioUnitario * PorcenBonifProd</code></remarks>
         public decimal BonifProd { get; set; }
     }
 }

@@ -35,8 +35,7 @@ namespace Domain
         /// <value>La propiedad <c>Cliente</c> de tipo <see cref="Domain.Cliente"/> representa el Cliente que nos compra los productos finales.</value>
         public Cliente Cliente { get; set; }
 
-        /// <value>La propiedad <c>CondVenta</c> representa la condición de venta aplicada por el cliente en la Factura.</value>
-        /// <remarks>Esta condición de venta esta relacionada con el método de pago elegido por el Cliente.</remarks>
+        /// <value>La propiedad <c>CondVenta</c> representa la condición de venta acordada con el cliente.</value>
         public String CondVenta { get; set; }
 
 
@@ -61,7 +60,7 @@ namespace Domain
         /// <remarks>Para obtener el valor de Total se realiza <code>Total = SubtotalFact - BonifFact</code></remarks>
         public decimal Total { get; set; }
 
-        /// <value>La propiedad <c>Moneda</c> representa la moneda utilizada en la transacción de la Factura.</value>
+        /// <value>La propiedad <c>Moneda</c> representa la moneda utilizada en la transacción de la venta.</value>
         /// <remarks>Por el momento, este campo siempre será ARS (Pesos Argentinos).</remarks>
         public String Moneda { get; set; }
 
