@@ -38,6 +38,8 @@ namespace Domain
         /// <value>La propiedad <c>CondVenta</c> representa la condición de venta acordada con el cliente.</value>
         public String CondVenta { get; set; }
 
+        /// <value>La propiedad <c>MedioPago</c> de tipo representa el medio de pago utilizado por el cliente para realizar la compra.</value>
+        public MedioPago MedioPago { get; set; }
 
         // Detalle de los productos vendidos
         /// <value>La propiedad <c>DetalleProductos</c> de tipo <see cref="List{FacturaDetalle}"/> representa el detalle completo de la lista de productos finales vendidos al cliente.</value>

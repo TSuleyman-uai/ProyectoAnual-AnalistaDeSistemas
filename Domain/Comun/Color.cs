@@ -7,18 +7,17 @@ using System.Threading.Tasks;
 namespace Domain
 {
     /// <summary>
-    /// Clase que define las propiedades de un Color.
+    /// Clase que define un color del, con su nombre y su código hexadecimal. Se utiliza para indicar los colores de los productos y mercaderías.
     /// </summary>
     public class Color
     {
-        /// <value>La propiedad <c>IdColor</c> representa el valor identificatorio único del Color.</value>
+        /// <value>La propiedad <c>IdColor</c> representa el valor identificatorio único del color.</value>
         public Guid IdColor { get; set; }
 
-        /// <value>La propiedad <c>Nombre</c> representa el nombre del color.</value>
+        /// <value>La propiedad <c>Nombre</c> representa el nombre con el que el negocio identifica al color.</value>
         public String Nombre { get; set; }
 
-        /// <value>La propiedad <c>CodigoHexadecimal</c> representa el valor hexadecimal para indicar el nivel de RGB que tiene el color.</value>
+        /// <value>La propiedad <c>CodigoHexadecimal</c> representa el color en formato hexadecimal RGB.</value>
         public String CodigoHexadecimal { get; set; }
-
     }
 }

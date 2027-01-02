@@ -46,9 +46,15 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Carrito.cs" />
+    <Compile Include="Compras\OrdenCompraCambioEstado.cs" />
+    <Compile Include="Compras\OrdenCompraEstado.cs" />
+    <Compile Include="Comun\CambioEstado.cs" />
     <Compile Include="Comun\Color.cs" />
     <Compile Include="Comun\ComprobanteDetalle.cs" />
     <Compile Include="Comun\EmpresaDatosHistoricos.cs" />
+    <Compile Include="Produccion\PedidoPersonalizadoCambioEstado.cs" />
+    <Compile Include="Produccion\PedidoPersonalizadoEstado.cs" />
+    <Compile Include="Ventas\MedioPago.cs" />
     <Compile Include="Ventas\PedidoVentaCambioEstado.cs" />
     <Compile Include="Ventas\PedidoVentaEstado.cs" />
     <Compile Include="Catalogo\MateriaPrima\MateriaPrimaCalidad.cs" />

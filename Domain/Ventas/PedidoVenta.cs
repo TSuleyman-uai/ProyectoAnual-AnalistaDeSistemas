@@ -54,10 +54,10 @@ namespace Domain
 
         /// <value>La propiedad <c>PorcentajeBonificacion</c> representa el porcentaje de bonificación presente en el subtotal final.</value>
         /// <remarks>Este valor puede ser nulo, ya que la venta puede no tener ninguna bonificación ni descuento.</remarks>
-        public Decimal PorcentajeBonifiacion { get; set; }
+        public Decimal PorcentajeBonificacion { get; set; }
 
         /// <value>La propiedad <c>Total</c> representa el valor del precio total a cobrar.</value>
-        /// <remarks>Para obtener el valor de Total se realiza <code>Total = Subtotal - (1 − PorcentajeBonificacion / 100)</code></remarks>
+        /// <remarks>Para obtener el valor de Total se realiza <code>Total = Subtotal * (1 − PorcentajeBonificacion / 100)</code></remarks>
         public Decimal Total { get; set; }
     }
 }
